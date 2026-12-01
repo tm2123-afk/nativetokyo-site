@@ -2,7 +2,7 @@
 title: "ビジネスシャツのNG3つ。当てはまったら、信用を落としています"
 description: "シャツは、もともと下着です。下着に装飾がいらないように、ビジネスシャツにも装飾はいりません。おしゃれのつもりで選んだシャツが、ビジネスの場でプレゼンス（格）を下げているNGを3つ、写真つきで解説します。売り場で勧められても、選んではいけない理由まで。"
 pubDate: 2026-11-24
-updatedDate: 2026-11-25
+updatedDate: 2026-12-01
 draft: false
 image: "/images/blog/haishoku-shirt.png"
 imageAlt: "白い無地のビジネスシャツの襟元と、同じ色のボタンのアップ"
@@ -76,6 +76,25 @@ NATIVETOKYOでは、プレゼンスを4つの要素「MOVE」で見ています�
 
 同じ白いシャツでも、装飾をなくすだけで、襟の線がまっすぐ出て、視線が自然に顔へ上がります。
 
+## 3つ以外にも、売り場に並んでいる装飾
+
+襟の裏や袖口だけでなく、襟の内側、前立て、袖口の表にまで、柄や刺しゅうを入れたシャツもあります。襟が二重になったもの、フリルの付いたものまであります。どれも、ビジネスシャツではなく、ただのカジュアルシャツです。
+
+<figure class="quote-figure">
+<img src="/images/blog/haishoku-shirt-ng-collage-1.jpg" alt="白いシャツの襟、前立て、袖口に、黒いチェック柄の布が入っている商品写真" loading="lazy" width="600" height="600" />
+<figcaption>× 襟、前立て、袖口に、チェックの切り替え</figcaption>
+</figure>
+
+<figure class="quote-figure">
+<img src="/images/blog/haishoku-shirt-ng-collage-2.jpg" alt="襟の内側の柄、二重のボタンダウン襟、袖口の刺しゅう、前立てのフリルが付いたシャツの商品写真" loading="lazy" width="1000" height="800" />
+<figcaption>× 襟の内側の柄、二重の襟、袖口の刺しゅう、フリル</figcaption>
+</figure>
+
+<figure class="quote-figure">
+<img src="/images/blog/haishoku-shirt-ng-double-collar.jpg" alt="紺のジャケットの下に、襟が二重になり、色のついたボタンが並ぶ白いシャツを着ている。首から下" loading="lazy" width="640" height="365" />
+<figcaption>× ジャケットを着ても、二重の襟と色ボタンが目立つ</figcaption>
+</figure>
+
 ## 装飾を足すほど、安く見える
 
 装飾を足す人は、「足した分だけ、良く見える」と考えています。でも、見る側は、そう受け取りません。
@@ -85,6 +104,31 @@ Weaver らが2012年に発表した研究があります。商品のセットを
 服の研究ではありませんが、装飾のあるシャツで起きていることも同じです。着ている本人は「白いシャツに、チェックと色糸を足した」と考えます。見る側は、白いシャツと装飾を平均して、**シャツ全体を安いものとして受け取ります。**
 
 おしゃれをしたいなら、シャツではなく、別の場所に1点だけにします。腕時計、眼鏡、ポケットチーフのどれか1つです。これが、MOVEのOです。ワンポイントの選び方は、[ジャケットにTシャツはビジネスで失礼か、についての記事](/blog/jacket-tshirt-business/)で書いています。
+
+## 装飾のほかに、守るビジネスシャツの基本
+
+装飾をなくしたら、次の基本を守ります。
+
+<div class="graphic">
+<p class="graphic-label">ビジネスシャツの基本</p>
+<div class="graphic-body">
+<p class="graphic-sub">色：白か、サックスブルー</p>
+似合う色は人によって少し違うが、この2色なら大きく外さない
+<p class="graphic-sub">袖：長袖だけ</p>
+半袖のシャツは、ビジネスシャツではない。夏でも長袖を着る
+<p class="graphic-sub">襟：ネクタイを締めるなら、ボタンダウンにしない</p>
+ボタンダウンは、カジュアル寄りの襟。ネクタイとは合わせない。夏のノーネクタイは、カッタウェイなど、ボタンがなくても襟が立つものを選ぶ
+<p class="graphic-sub">柄：ストライプは、細い線だけ</p>
+線が太いほど、カジュアルに見える
+<p class="graphic-sub">下に着るもの：下着やインナーは、着ない</p>
+シャツそのものが、下着だから
+</div>
+</div>
+
+<figure class="quote-figure">
+<img src="/images/blog/haishoku-shirt-ng-short-sleeve.jpg" alt="薄い紫の半袖のボタンダウンシャツに、濃い色のボタンが並んでいる。首から下" loading="lazy" width="998" height="666" />
+<figcaption>× 半袖、ボタンダウン、色のついたボタン</figcaption>
+</figure>
 
 ## 売り場で勧められても、選ばない
 
