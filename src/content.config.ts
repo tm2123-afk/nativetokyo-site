@@ -13,6 +13,8 @@ const blog = defineCollection({
     pinned: z.boolean().default(false),
     image: z.string().optional(),
     imageAlt: z.string().optional(),
+    // 記事ページのタイトルの下に出す、短い導入文（任意）
+    dek: z.string().optional(),
   }),
 });
 
