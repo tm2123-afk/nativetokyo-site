@@ -11,7 +11,7 @@ imageAlt: "紺のジャケットに濃紺のシャツ、グレーのパンツを
 ビジネスカジュアルの着こなしを検索すると、こんなコーデが「基本」として出てきます。
 
 <figure class="quote-figure">
-<img src="/images/blog/chino-suteru-before.jpg" alt="紺のジャケットに、黒いボタンの白いシャツ、黒いベルト、ベージュのストレートのチノパン、茶色の革靴を合わせた立ち姿。首から下" loading="lazy" width="672" height="900" />
+<img src="/images/blog/chino-suteru-before.jpg" alt="紺のジャケットに、黒いボタンの白いシャツ、茶色のベルト、ベージュのチノパン、茶色の革靴を合わせ、片手をポケットに入れた立ち姿。首から下" loading="lazy" width="672" height="1265" style="max-width:360px" />
 <figcaption>この写真は、ビジネスファッションのコーディネートを手がける、とある会社が紹介しているコーデと、まったく同じ組み合わせで再現したものです</figcaption>
 </figure>
 
@@ -55,7 +55,7 @@ imageAlt: "紺のジャケットに濃紺のシャツ、グレーのパンツを
 
 <div class="photo-compare">
 <figure>
-<img src="/images/blog/chino-suteru-ng-chino.jpg" alt="ストレートのベージュのチノパン。裾が靴の上でたまっている" loading="lazy" width="600" height="800" />
+<img src="/images/blog/chino-suteru-ng-chino.jpg" alt="ストレートのベージュのチノパン。裾が靴の上でたまっている" loading="lazy" width="600" height="1160" />
 <figcaption>× ストレートで、裾が余ったチノパン</figcaption>
 </figure>
 <figure>
@@ -74,7 +74,7 @@ imageAlt: "紺のジャケットに濃紺のシャツ、グレーのパンツを
 
 <div class="photo-compare">
 <figure>
-<img src="/images/blog/chino-suteru-ng-material.jpg" alt="スーツの上着のような紺のジャケットに、コットンのチノパンを合わせた腰まわり" loading="lazy" width="600" height="800" />
+<img src="/images/blog/chino-suteru-ng-material.jpg" alt="スーツの上着のような紺のジャケットに、コットンのチノパンを合わせた腰まわり" loading="lazy" width="600" height="627" />
 <figcaption>× スーツの上着に、コットンのチノパン</figcaption>
 </figure>
 <figure>
@@ -95,7 +95,7 @@ imageAlt: "紺のジャケットに濃紺のシャツ、グレーのパンツを
 
 <div class="photo-compare">
 <figure>
-<img src="/images/blog/chino-suteru-ng-shirt.jpg" alt="白いボタンダウンシャツに、黒いボタンが縦に並んでいる胸元" loading="lazy" width="600" height="800" />
+<img src="/images/blog/chino-suteru-ng-shirt.jpg" alt="白いシャツに、黒いボタンが縦に並んでいる胸元" loading="lazy" width="600" height="796" />
 <figcaption>× 白いシャツに、黒いボタン</figcaption>
 </figure>
 <figure>
@@ -108,7 +108,7 @@ imageAlt: "紺のジャケットに濃紺のシャツ、グレーのパンツを
 
 写真では、靴が茶色です。靴を茶色にして、「あえてカジュアルにしました」という感じを出したかったのかもしれません。
 
-でも、そうはなりません。このコーデでは、**意味のない色を1つ足して、ごちゃごちゃさせただけです。** 紺、白、ベージュ、黒のベルト、そこに茶色。色が増えるほど、視線の行き先が散ります。
+でも、そうはなりません。このコーデでは、**意味のない色を1つ足して、ごちゃごちゃさせただけです。** 紺、白、ベージュ。そこに、茶色のベルトと茶色の靴。色が増えるほど、視線の行き先が散ります。
 
 ### こんな感じに
 
@@ -116,7 +116,7 @@ imageAlt: "紺のジャケットに濃紺のシャツ、グレーのパンツを
 
 <div class="photo-compare">
 <figure>
-<img src="/images/blog/chino-suteru-ng-shoes.jpg" alt="ベージュのチノパンに、茶色の革靴を合わせた足元" loading="lazy" width="600" height="800" />
+<img src="/images/blog/chino-suteru-ng-shoes.jpg" alt="ベージュのチノパンに、茶色の革靴を合わせた足元" loading="lazy" width="600" height="442" />
 <figcaption>× 意味のない茶色が1色増えた足元</figcaption>
 </figure>
 <figure>
