@@ -3,6 +3,7 @@ title: "ビジネスカジュアルのチノパンは、捨てていい。よく
 description: "紺のジャケット、白いシャツ、ベージュのチノパン、茶色の靴。ビジネスカジュアルの基本として紹介されるこのコーデは、減点を避けただけの0点です。ストレートで裾の余ったチノパン、スーツのジャケットとの素材のチグハグ、黒いボタン、意味のない茶色の靴。一つずつダメ出しをして、ジャケパンでプレゼンス（存在感）を出すならどう選ぶかを、写真で解説します。"
 pubDate: 2026-12-07
 draft: false
+dek: "紺のジャケットに、ベージュのチノパン。「基本」として紹介されるそのコーデは、減点を避けただけの0点だ。"
 image: "/images/blog/chino-suteru-navy-jacket.jpg"
 imageAlt: "紺のジャケットに濃紺のシャツ、グレーのパンツを合わせ、胸ポケットに白いチーフを入れた男性の胸元"
 ---
@@ -10,11 +11,11 @@ imageAlt: "紺のジャケットに濃紺のシャツ、グレーのパンツを
 ビジネスカジュアルの着こなしを検索すると、こんなコーデが「基本」として出てきます。
 
 <figure class="quote-figure">
-<img src="/images/blog/chino-suteru-before.jpg" alt="紺のジャケットに白いシャツ、ベージュのチノパン、茶色の革靴を合わせた男性の立ち姿。首から下" loading="lazy" width="440" height="540" />
-<figcaption>出典：ライフブランディング「ビジネスカジュアルメンズの基本とカッコいい着こなし例＆選び方解説」（2018年）。首から上は、NATIVETOKYOで切り取っています</figcaption>
+<img src="/images/blog/chino-suteru-before.jpg" alt="紺のジャケットに、黒いボタンの白いシャツ、黒いベルト、ベージュのストレートのチノパン、茶色の革靴を合わせた立ち姿。首から下" loading="lazy" width="672" height="900" />
+<figcaption>この写真は、ビジネスファッションのコーディネートを手がける、とある会社が紹介しているコーデと、まったく同じ組み合わせで再現したものです</figcaption>
 </figure>
 
-紺のジャケットに、白いシャツ、ベージュのチノパン、茶色の革靴。
+紺のジャケットに、白いシャツ、ベージュのチノパン、茶色の革靴。**これを「正解」として教えている会社があります。**
 
 スーツほど堅くなく、それでいて仕事の場に出られる服を、という狙いは分かります。でも、**選ばれているアイテムが、一つ残らずプレゼンス（存在感）を下げています。** 失礼ではありません。減点も、されないでしょう。でも、これは減点を避けただけの0点です。そして、こういう服が「基本」として並んでいるから、みんなが同じ服を着ることになります。
 
@@ -52,10 +53,14 @@ imageAlt: "紺のジャケットに濃紺のシャツ、グレーのパンツを
 
 パンツは、**必ずテーパード**。長さは、裾が靴の上で余らないところまで。チノパンを残すなら、テーパードで、裾が余らない、きれいめのものだけです。冬なら、表面に起毛のあるウールのフランネルが、生地の表情で見せてくれます。
 
-<div class="photo-steps" style="max-width: 320px; margin-left: auto; margin-right: auto;">
+<div class="photo-compare">
 <figure>
-<img src="/images/blog/chino-suteru-grey-flannel.jpg" alt="紺のダブルのジャケットに、グレーのフランネルのスラックス、茶色の革の鞄を合わせた男性。首から下" loading="lazy" width="600" height="800" />
-<figcaption>グレーのフランネルを、裾を余らせずに</figcaption>
+<img src="/images/blog/chino-suteru-ng-chino.jpg" alt="ストレートのベージュのチノパン。裾が靴の上でたまっている" loading="lazy" width="600" height="800" />
+<figcaption>× ストレートで、裾が余ったチノパン</figcaption>
+</figure>
+<figure>
+<img src="/images/blog/chino-suteru-grey-flannel.jpg" alt="紺のダブルのジャケットに、グレーのフランネルのスラックスを合わせた男性。首から下" loading="lazy" width="600" height="800" />
+<figcaption>○ テーパードのフランネルを、裾を余らせずに</figcaption>
 </figure>
 </div>
 
@@ -67,10 +72,14 @@ imageAlt: "紺のジャケットに濃紺のシャツ、グレーのパンツを
 
 ジャケットは、スーツの上着ではなく、**単品として作られたもの**を選びます。肩パッドが強くないものにすると、スーツとの違いがはっきり出ます。紺のブレザーも、いい選択です。生地に織りの表情があるジャケットなら、パンツとの素材の差も自然になじみます。
 
-<div class="photo-steps" style="max-width: 320px; margin-left: auto; margin-right: auto;">
+<div class="photo-compare">
+<figure>
+<img src="/images/blog/chino-suteru-ng-material.jpg" alt="スーツの上着のような紺のジャケットに、コットンのチノパンを合わせた腰まわり" loading="lazy" width="600" height="800" />
+<figcaption>× スーツの上着に、コットンのチノパン</figcaption>
+</figure>
 <figure>
 <img src="/images/blog/chino-suteru-navy-jacket.jpg" alt="肩パッドの強くない紺のジャケットに、濃紺のシャツとグレーのパンツを合わせた男性。首から下" loading="lazy" width="600" height="800" />
-<figcaption>スーツではない、単品の紺のジャケット</figcaption>
+<figcaption>○ 単品として作られた紺のジャケット</figcaption>
 </figure>
 </div>
 
@@ -84,10 +93,14 @@ imageAlt: "紺のジャケットに濃紺のシャツ、グレーのパンツを
 
 ボタンは、シャツと同じ色にします。そのうえで、ジャケパンの日は、**シャツの色や柄を、スーツの日から変えてみます。** 細いストライプや、ジャケットと同じ色の濃紺のシャツなら、スーツの日とは違う装いになります。
 
-<div class="photo-steps" style="max-width: 320px; margin-left: auto; margin-right: auto;">
+<div class="photo-compare">
 <figure>
-<img src="/images/blog/chino-suteru-white-trousers.jpg" alt="紺のダブルのジャケットに、ストライプのシャツと白いパンツ、茶色のモンクストラップを合わせた男性。首から下" loading="lazy" width="600" height="800" />
-<figcaption>ストライプのシャツで、スーツの日と変える</figcaption>
+<img src="/images/blog/chino-suteru-ng-shirt.jpg" alt="白いボタンダウンシャツに、黒いボタンが縦に並んでいる胸元" loading="lazy" width="600" height="800" />
+<figcaption>× 白いシャツに、黒いボタン</figcaption>
+</figure>
+<figure>
+<img src="/images/blog/chino-suteru-white-trousers.jpg" alt="紺のダブルのジャケットに、ストライプのシャツと白いパンツを合わせた男性。首から下" loading="lazy" width="600" height="800" />
+<figcaption>○ ボタンはシャツと同じ色。シャツの柄で変える</figcaption>
 </figure>
 </div>
 
@@ -101,10 +114,14 @@ imageAlt: "紺のジャケットに濃紺のシャツ、グレーのパンツを
 
 スーツの日と違う装いにしたいなら、色を足すのではなく、**靴の形を変えます。** ひもで締める革靴から、ローファーに替える。それだけで、スーツの日とははっきり違う足元になります。
 
-<div class="photo-steps" style="max-width: 320px; margin-left: auto; margin-right: auto;">
+<div class="photo-compare">
 <figure>
-<img src="/images/blog/chino-suteru-loafer.jpg" alt="チャコールグレーのフランネルのパンツに、黒い靴下と黒い革のローファーを合わせた足元" loading="lazy" width="600" height="800" />
-<figcaption>色ではなく、形を変える：黒のローファー</figcaption>
+<img src="/images/blog/chino-suteru-ng-shoes.jpg" alt="ベージュのチノパンに、茶色の革靴を合わせた足元" loading="lazy" width="600" height="800" />
+<figcaption>× 意味のない茶色が1色増えた足元</figcaption>
+</figure>
+<figure>
+<img src="/images/blog/chino-suteru-loafer.jpg" alt="チャコールグレーのフランネルのパンツに、黒いローファーを合わせた足元" loading="lazy" width="600" height="800" />
+<figcaption>○ 色ではなく、形を変える：黒のローファー</figcaption>
 </figure>
 </div>
 
@@ -140,10 +157,6 @@ imageAlt: "紺のジャケットに濃紺のシャツ、グレーのパンツを
 裾の長さと太さが完璧でないと使えない
 </div>
 </div>
-
-**出典**
-
-- [ライフブランディング「ビジネスカジュアルメンズの基本とカッコいい着こなし例＆選び方解説」（2018年）](https://www.lifebranding.co.jp/logi-lab/)
 
 ---
 
