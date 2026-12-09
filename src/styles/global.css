@@ -217,6 +217,12 @@ details > summary::-webkit-details-marker { display: none; }
   border: 1px solid var(--color-line);
   display: block;
 }
+/* 全身のスナップは縦長（9:16）で、切れずに見せる */
+.photo-compare.tall img,
+.photo-steps.tall img {
+  aspect-ratio: 9 / 16;
+}
+
 .photo-steps figcaption {
   margin-top: 8px;
   font-size: 13px;

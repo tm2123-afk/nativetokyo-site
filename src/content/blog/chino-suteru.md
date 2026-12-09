@@ -55,7 +55,7 @@ imageAlt: "紺のジャケットに濃紺のシャツ、グレーのパンツを
 
 <div class="photo-compare">
 <figure>
-<img src="/images/blog/chino-suteru-ng-chino.jpg" alt="ストレートのベージュのチノパン。裾が靴の上でたまっている" loading="lazy" width="600" height="1160" />
+<img src="/images/blog/chino-suteru-ng-chino.jpg" alt="ストレートのベージュのチノパン。裾が靴の上でたまっている" loading="lazy" width="600" height="800" />
 <figcaption>× ストレートで、裾が余ったチノパン</figcaption>
 </figure>
 <figure>
@@ -74,7 +74,7 @@ imageAlt: "紺のジャケットに濃紺のシャツ、グレーのパンツを
 
 <div class="photo-compare">
 <figure>
-<img src="/images/blog/chino-suteru-ng-material.jpg" alt="スーツの上着のような紺のジャケットに、コットンのチノパンを合わせた腰まわり" loading="lazy" width="600" height="627" />
+<img src="/images/blog/chino-suteru-ng-material.jpg" alt="スーツの上着のような紺のジャケットに、コットンのチノパンを合わせた腰まわり" loading="lazy" width="600" height="800" />
 <figcaption>× スーツの上着に、コットンのチノパン</figcaption>
 </figure>
 <figure>
@@ -95,7 +95,7 @@ imageAlt: "紺のジャケットに濃紺のシャツ、グレーのパンツを
 
 <div class="photo-compare">
 <figure>
-<img src="/images/blog/chino-suteru-ng-shirt.jpg" alt="白いシャツに、黒いボタンが縦に並んでいる胸元" loading="lazy" width="600" height="796" />
+<img src="/images/blog/chino-suteru-ng-shirt.jpg" alt="白いシャツに、黒いボタンが縦に並んでいる胸元" loading="lazy" width="600" height="800" />
 <figcaption>× 白いシャツに、黒いボタン</figcaption>
 </figure>
 <figure>
@@ -116,7 +116,7 @@ imageAlt: "紺のジャケットに濃紺のシャツ、グレーのパンツを
 
 <div class="photo-compare">
 <figure>
-<img src="/images/blog/chino-suteru-ng-shoes.jpg" alt="ベージュのチノパンに、茶色の革靴を合わせた足元" loading="lazy" width="600" height="442" />
+<img src="/images/blog/chino-suteru-ng-shoes.jpg" alt="ベージュのチノパンに、茶色の革靴を合わせた足元" loading="lazy" width="600" height="800" />
 <figcaption>× 意味のない茶色が1色増えた足元</figcaption>
 </figure>
 <figure>

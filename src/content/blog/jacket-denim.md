@@ -1,5 +1,5 @@
 ---
-title: "ジャケットにデニムはなぜダサいのか。きれいめコーデ5つの法則"
+title: "こんなデニムとジャケットのコーデ、していませんか。きれいめの正解コーデ5つの法則"
 description: "紺のジャケットに、ボーダーのTシャツ、濃いジーンズ、茶色の靴。「きれいめの普段着」として紹介されるこのコーデから、プレゼンス（存在感）は出ません。スーツのジャケット、メリハリのない色、首元の暗いTシャツ、長すぎる裾、色の多い靴。なぜダサく見えるのかを写真で一つずつ解説し、仕事でも休日でも垢抜けるジャケットとデニムの5つの法則をまとめます。"
 pubDate: 2026-12-10
 draft: false
@@ -10,7 +10,7 @@ imageAlt: "紺のジャケットに、ボーダーのTシャツ、濃い色の�
 「きれいめの普段着」で検索すると、こんなコーデが出てきます。
 
 <figure class="quote-figure">
-<img src="/images/blog/jacket-denim-before.jpg" alt="紺のジャケットに、ボーダーのTシャツ、濃い色のジーンズ、茶色の革靴を合わせた立ち姿。首から下" loading="lazy" width="672" height="994" style="max-width:360px" />
+<img src="/images/blog/jacket-denim-before.jpg" alt="紺のジャケットに、ボーダーのTシャツ、濃い色のジーンズ、茶色の革靴を合わせた立ち姿。首から下" loading="lazy" width="672" height="896" style="max-width:360px" />
 <figcaption>この写真は、ビジネスファッションのコーディネートを手がける、とある会社が紹介しているコーデと、まったく同じ組み合わせで再現したものです</figcaption>
 </figure>
 
@@ -30,7 +30,7 @@ imageAlt: "紺のジャケットに、ボーダーのTシャツ、濃い色の�
 
 <div class="photo-steps" style="max-width:320px;margin-left:auto;margin-right:auto">
 <figure>
-<img src="/images/blog/jacket-denim-ng-jacket.jpg" alt="肩パッドの入った、スーツの上着のような紺のジャケットの肩まわり" loading="lazy" width="600" height="503" />
+<img src="/images/blog/jacket-denim-ng-jacket.jpg" alt="肩パッドの入った、スーツの上着のような紺のジャケットの肩まわり" loading="lazy" width="600" height="800" />
 <figcaption>× 肩パッドの入った、スーツの上着</figcaption>
 </figure>
 </div>
@@ -43,7 +43,7 @@ imageAlt: "紺のジャケットに、ボーダーのTシャツ、濃い色の�
 
 <div class="photo-steps" style="max-width:320px;margin-left:auto;margin-right:auto">
 <figure>
-<img src="/images/blog/jacket-denim-ng-tone.jpg" alt="紺のジャケット、青いボーダーのTシャツ、濃い紺のジーンズで、全体が青系にまとまった上半身" loading="lazy" width="600" height="816" />
+<img src="/images/blog/jacket-denim-ng-tone.jpg" alt="紺のジャケット、青いボーダーのTシャツ、濃い紺のジーンズで、全体が青系にまとまった上半身" loading="lazy" width="600" height="800" />
 <figcaption>× 全部が青系で、境目がない</figcaption>
 </figure>
 </div>
@@ -58,7 +58,7 @@ Tシャツは、論外です。
 
 <div class="photo-steps" style="max-width:320px;margin-left:auto;margin-right:auto">
 <figure>
-<img src="/images/blog/jacket-denim-ng-tshirt.jpg" alt="青と白のボーダーで、首元だけ濃い紺になっているTシャツ" loading="lazy" width="600" height="565" />
+<img src="/images/blog/jacket-denim-ng-tshirt.jpg" alt="青と白のボーダーで、首元だけ濃い紺になっているTシャツ" loading="lazy" width="600" height="800" />
 <figcaption>× ボーダーで、首元だけ暗い</figcaption>
 </figure>
 </div>
@@ -83,7 +83,7 @@ Tシャツは、論外です。
 
 <div class="photo-steps" style="max-width:320px;margin-left:auto;margin-right:auto">
 <figure>
-<img src="/images/blog/jacket-denim-ng-jeans.jpg" alt="濃い紺のジーンズの裾が、足首の上でたまっている足元" loading="lazy" width="600" height="573" />
+<img src="/images/blog/jacket-denim-ng-jeans.jpg" alt="濃い紺のジーンズの裾が、足首の上でたまっている足元" loading="lazy" width="600" height="800" />
 <figcaption>× ジャケットと同じ色で、裾がたまっている</figcaption>
 </figure>
 </div>
@@ -100,7 +100,7 @@ Tシャツは、論外です。
 
 <div class="photo-steps" style="max-width:320px;margin-left:auto;margin-right:auto">
 <figure>
-<img src="/images/blog/jacket-denim-ng-shoes.jpg" alt="ベージュの底と、白っぽい靴ひもが入った、茶色の革靴" loading="lazy" width="600" height="273" />
+<img src="/images/blog/jacket-denim-ng-shoes.jpg" alt="ベージュの底と、白っぽい靴ひもが入った、茶色の革靴" loading="lazy" width="600" height="800" />
 <figcaption>× 底はベージュ、ひもは白っぽい。色が多すぎる</figcaption>
 </figure>
 </div>
@@ -125,39 +125,39 @@ Tシャツは、論外です。
 </div>
 </div>
 
-最初のコーデと並べると、違いがはっきりします。
+### プレゼンス（存在感）のある、垢抜けたコーデ
 
-<div class="photo-compare">
+<div class="photo-compare tall">
 <figure>
-<img src="/images/blog/jacket-denim-before.jpg" alt="紺のジャケットに、ボーダーのTシャツ、濃い色のジーンズ、茶色の革靴を合わせた立ち姿。首から下" loading="lazy" width="672" height="994" />
+<img src="/images/blog/jacket-denim-before-tall.jpg" alt="紺のジャケットに、ボーダーのTシャツ、濃い色のジーンズ、茶色の革靴を合わせた立ち姿。首から下" loading="lazy" width="600" height="1067" />
 <figcaption>× 「きれいめ」として紹介されているコーデ</figcaption>
 </figure>
 <figure>
-<img src="/images/blog/jacket-denim-ok-whitet.jpg" alt="紺のダブルのジャケットに、白いTシャツ、色の薄いジーンズ、黒いローファーを合わせた男性。首から下" loading="lazy" width="600" height="1055" />
+<img src="/images/blog/jacket-denim-ok-whitet.jpg" alt="紺のダブルのジャケットに、白いTシャツ、色の薄いジーンズ、黒いローファーを合わせた男性。首から下" loading="lazy" width="600" height="1067" />
 <figcaption>○ 白いTシャツ、薄い色のジーンズ、1色のローファー</figcaption>
 </figure>
 </div>
 
 同じ法則で組んだ例です。
 
-<div class="photo-steps">
+<div class="photo-steps tall">
 <figure>
-<img src="/images/blog/jacket-denim-ok-loafer.jpg" alt="紺のジャケットに、白いシャツ、色の薄いジーンズ、茶色のローファーを合わせた男性。首から下" loading="lazy" width="600" height="1030" />
+<img src="/images/blog/jacket-denim-ok-loafer.jpg" alt="紺のジャケットに、白いシャツ、色の薄いジーンズ、茶色のローファーを合わせた男性。首から下" loading="lazy" width="600" height="1067" />
 <figcaption>白いシャツで、メリハリを付ける</figcaption>
 </figure>
 <figure>
-<img src="/images/blog/jacket-denim-ok-sneaker.jpg" alt="紺のダブルのジャケットに、ジーンズと白いスニーカーを合わせて歩く男性。首から下" loading="lazy" width="600" height="889" />
+<img src="/images/blog/jacket-denim-ok-sneaker.jpg" alt="紺のダブルのジャケットに、ジーンズと白いスニーカーを合わせて歩く男性。首から下" loading="lazy" width="600" height="1067" />
 <figcaption>休日なら、白いスニーカー</figcaption>
 </figure>
 </div>
 
-<div class="photo-steps">
+<div class="photo-steps tall">
 <figure>
-<img src="/images/blog/jacket-denim-ok-unstructured.jpg" alt="柔らかい仕立ての青いダブルのジャケットに、色の薄いジーンズと黒いローファーを合わせた男性。首から下" loading="lazy" width="600" height="1108" />
+<img src="/images/blog/jacket-denim-ok-unstructured.jpg" alt="柔らかい仕立ての青いダブルのジャケットに、色の薄いジーンズと黒いローファーを合わせた男性。首から下" loading="lazy" width="600" height="1067" />
 <figcaption>肩パッドのない、柔らかいジャケット</figcaption>
 </figure>
 <figure>
-<img src="/images/blog/jacket-denim-ok-white-shirt.jpg" alt="紺のジャケットに、白いシャツ、色の薄いジーンズ、茶色のスエードの靴を合わせた男性。首から下" loading="lazy" width="600" height="766" />
+<img src="/images/blog/jacket-denim-ok-white-shirt.jpg" alt="紺のジャケットに、白いシャツ、色の薄いジーンズ、茶色のスエードの靴を合わせた男性。首から下" loading="lazy" width="600" height="1067" />
 <figcaption>ジーンズは、ジャケットよりはっきり薄く</figcaption>
 </figure>
 </div>
