@@ -71,7 +71,7 @@ imageAlt: "白いシャツとネクタイの上に、薄いグレーのVネッ�
 <figcaption>× ネクタイの上に、セーター</figcaption>
 </figure>
 <figure>
-<img src="/images/blog/winter-sweater-coat-tie-upper.jpg" alt="紺のスーツにネクタイを締め、上に紺のコートを羽織った上半身" loading="lazy" width="600" height="800" />
+<img src="/images/blog/winter-sweater-coat-tie-upper.jpg" data-full="/images/blog/winter-sweater-coat-tie-full.jpg" alt="紺のスーツにネクタイを締め、上に紺のコートを羽織った上半身" loading="lazy" width="600" height="800" />
 <figcaption>○ ネクタイをするなら、暖かさはコートで</figcaption>
 </figure>
 </div>
@@ -82,7 +82,7 @@ imageAlt: "白いシャツとネクタイの上に、薄いグレーのVネッ�
 <figcaption>× ネクタイの上に、セーター</figcaption>
 </figure>
 <figure>
-<img src="/images/blog/winter-sweater-coat-sweater-upper.jpg" alt="襟を開けたシャツに、茶色のVネックのセーターを重ね、厚手のコートを羽織った上半身" loading="lazy" width="600" height="800" />
+<img src="/images/blog/winter-sweater-coat-sweater-upper.jpg" data-full="/images/blog/winter-sweater-coat-sweater-full.jpg" alt="襟を開けたシャツに、茶色のVネックのセーターを重ね、厚手のコートを羽織った上半身" loading="lazy" width="600" height="800" />
 <figcaption>○ セーターを着るなら、ネクタイはしない</figcaption>
 </figure>
 </div>

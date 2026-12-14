@@ -118,6 +118,29 @@ const articleLd = {
             body.insertBefore(cta, target);
           })();
         </script>
+        <!-- 記事内の写真をクリックで拡大。data-full があれば、切り抜く前の全身の写真を出す -->
+        <div class="zoom" id="zoom" hidden><img alt="" /></div>
+        <script is:inline>
+          (function () {
+            var body = document.getElementById('post-body');
+            var box = document.getElementById('zoom');
+            if (!body || !box) return;
+            var big = box.querySelector('img');
+            body.querySelectorAll('figure img').forEach(function (img) {
+              img.classList.add('zoomable');
+              img.addEventListener('click', function () {
+                big.src = img.dataset.full || img.currentSrc || img.src;
+                big.alt = img.alt;
+                box.hidden = false;
+                document.body.style.overflow = 'hidden';
+                if (window.gtag) window.gtag('event', 'image_zoom', { image: big.src.split('/').pop() });
+              });
+            });
+            function close() { box.hidden = true; big.src = ''; document.body.style.overflow = ''; }
+            box.addEventListener('click', close);
+            document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !box.hidden) close(); });
+          })();
+        </script>
 
         <!-- 著者 -->
         <div class="post-author">
@@ -318,6 +341,10 @@ const articleLd = {
   .post-byline-name { margin: 0; font-size: 14px; font-weight: 700; color: #141414; }
   .post-byline-meta { margin: 2px 0 0; font-size: 13px; color: #8a8a8a; }
   .post-article { background: #fff; padding: 40px 0 72px; }
+  .prose-nt img.zoomable { cursor: zoom-in; }
+  .zoom { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; padding: 24px; background: rgba(17,17,17,.92); cursor: zoom-out; }
+  .zoom[hidden] { display: none; }
+  .zoom img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
   .post-hero { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: center 30%; margin: 0 0 48px; }
   @media (min-width: 960px) {
     .post-hero { width: calc(100% + 200px); max-width: none; margin-left: -100px; }

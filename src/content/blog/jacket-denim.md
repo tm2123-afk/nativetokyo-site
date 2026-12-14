@@ -30,7 +30,7 @@ imageAlt: "紺のジャケットに、ボーダーのTシャツ、濃い色の�
 
 <div class="photo-steps" style="max-width:320px;margin-left:auto;margin-right:auto">
 <figure>
-<img src="/images/blog/jacket-denim-ng-jacket.jpg" alt="肩パッドの入った、スーツの上着のような紺のジャケットの肩まわり" loading="lazy" width="600" height="800" />
+<img src="/images/blog/jacket-denim-ng-jacket.jpg" data-full="/images/blog/jacket-denim-before.jpg" alt="肩パッドの入った、スーツの上着のような紺のジャケットの肩まわり" loading="lazy" width="600" height="800" />
 <figcaption>× 肩パッドの入った、スーツの上着</figcaption>
 </figure>
 </div>
@@ -43,7 +43,7 @@ imageAlt: "紺のジャケットに、ボーダーのTシャツ、濃い色の�
 
 <div class="photo-steps" style="max-width:320px;margin-left:auto;margin-right:auto">
 <figure>
-<img src="/images/blog/jacket-denim-ng-tone.jpg" alt="紺のジャケット、青いボーダーのTシャツ、濃い紺のジーンズで、全体が青系にまとまった上半身" loading="lazy" width="600" height="800" />
+<img src="/images/blog/jacket-denim-ng-tone.jpg" data-full="/images/blog/jacket-denim-before.jpg" alt="紺のジャケット、青いボーダーのTシャツ、濃い紺のジーンズで、全体が青系にまとまった上半身" loading="lazy" width="600" height="800" />
 <figcaption>× 全部が青系で、境目がない</figcaption>
 </figure>
 </div>
@@ -58,7 +58,7 @@ Tシャツは、論外です。
 
 <div class="photo-steps" style="max-width:320px;margin-left:auto;margin-right:auto">
 <figure>
-<img src="/images/blog/jacket-denim-ng-tshirt.jpg" alt="青と白のボーダーで、首元だけ濃い紺になっているTシャツ" loading="lazy" width="600" height="800" />
+<img src="/images/blog/jacket-denim-ng-tshirt.jpg" data-full="/images/blog/jacket-denim-before.jpg" alt="青と白のボーダーで、首元だけ濃い紺になっているTシャツ" loading="lazy" width="600" height="800" />
 <figcaption>× ボーダーで、首元だけ暗い</figcaption>
 </figure>
 </div>
@@ -83,7 +83,7 @@ Tシャツは、論外です。
 
 <div class="photo-steps" style="max-width:320px;margin-left:auto;margin-right:auto">
 <figure>
-<img src="/images/blog/jacket-denim-ng-jeans.jpg" alt="濃い紺のジーンズの裾が、足首の上でたまっている足元" loading="lazy" width="600" height="800" />
+<img src="/images/blog/jacket-denim-ng-jeans.jpg" data-full="/images/blog/jacket-denim-before.jpg" alt="濃い紺のジーンズの裾が、足首の上でたまっている足元" loading="lazy" width="600" height="800" />
 <figcaption>× ジャケットと同じ色で、裾がたまっている</figcaption>
 </figure>
 </div>
@@ -100,7 +100,7 @@ Tシャツは、論外です。
 
 <div class="photo-steps" style="max-width:320px;margin-left:auto;margin-right:auto">
 <figure>
-<img src="/images/blog/jacket-denim-ng-shoes.jpg" alt="ベージュの底と、白っぽい靴ひもが入った、茶色の革靴" loading="lazy" width="600" height="800" />
+<img src="/images/blog/jacket-denim-ng-shoes.jpg" data-full="/images/blog/jacket-denim-before.jpg" alt="ベージュの底と、白っぽい靴ひもが入った、茶色の革靴" loading="lazy" width="600" height="800" />
 <figcaption>× 底はベージュ、ひもは白っぽい。色が多すぎる</figcaption>
 </figure>
 </div>
