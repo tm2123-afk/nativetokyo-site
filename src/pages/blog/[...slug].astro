@@ -81,7 +81,7 @@ const articleLd = {
 
     <article class="post-article">
       <div class="post-col">
-        {post.data.image && (
+        {post.data.image && !post.data.hideHero && (
           <img
             src={post.data.image}
             alt={post.data.imageAlt || post.data.title}
