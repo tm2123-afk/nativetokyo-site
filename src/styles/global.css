@@ -217,6 +217,14 @@ details > summary::-webkit-details-marker { display: none; }
   border: 1px solid var(--color-line);
   display: block;
 }
+/* 複数の写真にまとめて付ける注記（出典など） */
+.photo-note {
+  margin-top: -1.2em;
+  font-size: 12px;
+  line-height: 1.7;
+  color: #8a8a8a;
+}
+
 /* 全身のスナップは縦長（9:16）で、切れずに見せる */
 .photo-compare.tall img,
 .photo-steps.tall img {
