@@ -1,32 +1,25 @@
 ---
 title: "ビジネスの服装は、サイズが合わないと逆効果。「一応きれいにした人」が損をする理由"
-description: "アイロンをかけたシャツに、ネクタイ、きちんとしたニット。一応きれいにしたのに、なぜかプレゼンス（存在感）が出ない。原因はサイズです。ピチピチのニット、ダボダボのシャツ、たまった裾。サイズが合っていないと、きれいにした努力が逆効果になる理由と、正しいサイズの基準を写真で解説します。"
+description: "アイロンをかけたシャツに、ネクタイ。一応きれいにしたのに、なぜかプレゼンス（存在感）が出ない。原因はサイズ感です。ピチピチの服、腕まわりがダボダボのシャツ。サイズが合っていないと、きれいにした努力が逆効果になる理由と、シャツの正しい選び方を写真で解説します。"
 pubDate: 2026-12-19
 draft: false
 hideHero: true
 dek: "アイロンもかけた。ネクタイも締めた。それでも、サイズが合っていなければ、全部が逆効果になる。"
 image: "/images/blog/size-ng-shirt.jpg"
-imageAlt: "白いシャツにネクタイ、紺のパンツを合わせた立ち姿。シャツが腰まわりで膨らんでいる。首から下"
+imageAlt: "白いシャツにネクタイを締めた上半身。腕まわりの生地が余っている"
 ---
 アイロンをかけたシャツに、ネクタイを締める。ニットもきちんと着る。<strong>一応、きれいにはしている。</strong>
 
 でも、こんな姿になっていないでしょうか。
 
-<div class="photo-steps tall">
+<div class="photo-steps">
 <figure>
-<img src="/images/blog/size-ng-knit.jpg" alt="ネクタイの上に、体に張りつくグレーのニットを着た立ち姿。首から下" loading="lazy" width="600" height="1067" />
+<img src="/images/blog/size-ng-knit.jpg" alt="ネクタイの上に、体に張りつくグレーのニットを着た上半身" loading="lazy" width="600" height="800" />
 <figcaption>× 体に張りつくニット</figcaption>
 </figure>
 <figure>
-<img src="/images/blog/size-ng-shirt.jpg" alt="白いシャツにネクタイ、紺のパンツを合わせた立ち姿。シャツが腰まわりで膨らんでいる。首から下" loading="lazy" width="600" height="1067" />
-<figcaption>× 腰まわりが膨らんだシャツ</figcaption>
-</figure>
-</div>
-
-<div class="photo-steps" style="max-width:320px;margin-left:auto;margin-right:auto">
-<figure>
-<img src="/images/blog/size-ng-pink.jpg" alt="ピンクのシャツに、太いグレーのパンツを合わせた立ち姿。シャツの身幅と袖が余っている。首から下" loading="lazy" width="600" height="1067" />
-<figcaption>× 身幅も袖も余ったシャツ</figcaption>
+<img src="/images/blog/size-ng-shirt.jpg" alt="白いシャツにネクタイを締めた上半身。腕まわりの生地が余っている" loading="lazy" width="600" height="800" />
+<figcaption>× 腕まわりがダボダボのシャツ</figcaption>
 </figure>
 </div>
 <p class="photo-note">ビジネスファッションのコーディネートを手がける、とある会社が紹介しているコーデ</p>
@@ -35,21 +28,36 @@ imageAlt: "白いシャツにネクタイ、紺のパンツを合わせた立ち
 
 そして、<strong>サイズが合っていないと、「一応きれいにした」ことが、かえって逆効果になります。</strong>
 
-## 1. ピチピチのニットは、体の線を全部見せる
+## 1. ピチピチの服は、ニットでもシャツでもNG
 
-小さいニットは、体に張りつきます。お腹のふくらみ、肩の丸み、腕の太さ。隠したい体の線が、全部そのまま出ます。
+小さい服は、体に張りつきます。お腹のふくらみ、肩の丸み、腕の太さ。隠したい体の線が、全部そのまま出ます。
 
-しかも、引っぱられた生地は横にシワが寄ります。きれいに着たつもりのニットが、窮屈そう、無理をしていそう、その場にふさわしくない。そんな印象を与えてしまうのです。
+しかも、引っぱられた生地は横にシワが寄ります。きれいに着たつもりの服が、窮屈そう、無理をしていそう、その場にふさわしくない。そんな印象を与えてしまうのです。これは、ニットでもシャツでも同じです。
+
+そもそも、写真のようにネクタイの上にニットを着るのは、ビジネスではNGです。<strong>ビジネススーツに、ニットは合わせません。</strong>理由は、[冬の商談のセーターについての記事](/blog/winter-sweater/)で書いています。
 
 ## 2. ダボダボのシャツは、借りてきた服に見える
 
-大きいシャツは、腰まわりで生地が余って、ベルトの上に膨らみます。袖は手首を越えて、手の甲にかかる。肩の縫い目は、肩から落ちて腕の上にある。
+大きいシャツは、腕まわりで生地が余って、袖がふくらみます。肩の縫い目は肩から落ちて、腕の上にある。
+
+<div class="photo-steps" style="max-width:320px;margin-left:auto;margin-right:auto">
+<figure>
+<img src="/images/blog/size-ng-pink.jpg" alt="ピンクのシャツの上半身。腕まわりの生地が余って、袖がふくらんでいる" loading="lazy" width="600" height="800" />
+<figcaption>× 腕まわりがダボダボのシャツ</figcaption>
+</figure>
+</div>
 
 <strong>体に合っていない服は、自分のために選んだ服に見えません。</strong>誰かのシャツを借りて着ているような姿になります。
 
-## 3. 裾がたまったパンツは、全体をだらしなく見せる
+## サイズが合っていないと、ここまで読み取れる
 
-上半身がきちんとしていても、パンツの裾が靴の上で何重にもたまっていると、全体が重く、だらしなく見えます。足元は、思っている以上に見られています。
+既製品のシャツを買うとき、多くの人は、首まわりと袖の長さだけを合わせて選びます。
+
+ところが、シャツには、スリムフィットやレギュラーフィットといった、体の形に合わせた型があります。例えば、お腹が出ているからとレギュラーを選ぶ。すると、お腹まわりには合っても、腕まわりがダボダボになる。写真のシャツは、まさにこの状態です。
+
+オーダーで作れば、こうはなりません。既製品でも、ブランドやメーカーによって、型の基準はまったく違います。自分の体にぴったりの1枚は、探せば見つかります。
+
+つまり、サイズの合っていないシャツから、相手はこう読み取ります。<strong>自分の体を分かっていない。自分に合うものを探す努力もしていない。</strong>サイズが合っていないだけで、ここまで伝わってしまうのです。
 
 ## なぜ「一応」が逆効果になるのか
 
@@ -61,58 +69,49 @@ imageAlt: "白いシャツにネクタイ、紺のパンツを合わせた立ち
 
 サイズの合っていないシャツとネクタイは、それと同じに見えます。<strong>自分で選んだ服ではなく、渡された服を着ている人。</strong>ビジネスの場面で、プレゼンス（存在感）が出るはずがありません。
 
-スーツが、サイズ感＞生地＞デザインの順で決まることは、[スーツの原点についての記事](/blog/suit-genten/)でも書きました。シャツやニットも、まったく同じです。
+スーツが、サイズ感＞生地＞デザインの順で決まることは、[スーツの原点についての記事](/blog/suit-genten/)でも書きました。シャツも、まったく同じです。
 
-## 正解：サイズの基準
+## 正解：自分の体に合った1枚を選ぶ
 
-サイズの合った服は、高い服でなくても、自分のために選んだ服に見えます。
+サイズの合ったシャツは、高いシャツでなくても、自分のために選んだ服に見えます。
 
-<div class="photo-compare tall">
+<div class="photo-compare">
 <figure>
-<img src="/images/blog/size-ng-shirt.jpg" alt="白いシャツにネクタイ、紺のパンツを合わせた立ち姿。シャツが腰まわりで膨らんでいる。首から下" loading="lazy" width="600" height="1067" />
-<figcaption>× 腰まわりが膨らんだシャツ</figcaption>
+<img src="/images/blog/size-ng-shirt.jpg" alt="白いシャツにネクタイを締めた上半身。腕まわりの生地が余っている" loading="lazy" width="600" height="800" />
+<figcaption>× 腕まわりがダボダボ</figcaption>
 </figure>
 <figure>
-<img src="/images/blog/size-ok-white.jpg" alt="体に沿った白いシャツに、茶色のベルトと濃い茶色のパンツを合わせて歩く男性。首から下" loading="lazy" width="600" height="1067" />
-<figcaption>○ 胴まわりが余らない白いシャツ</figcaption>
-</figure>
-</div>
-
-<div class="photo-compare tall">
-<figure>
-<img src="/images/blog/size-ng-pink.jpg" alt="ピンクのシャツに、太いグレーのパンツを合わせた立ち姿。シャツの身幅と袖が余っている。首から下" loading="lazy" width="600" height="1067" />
-<figcaption>× 身幅も袖も余ったシャツ、太いパンツ</figcaption>
-</figure>
-<figure>
-<img src="/images/blog/size-ok-grey.jpg" alt="水色のシャツに、グレーのパンツと茶色の靴を合わせた立ち姿。首から下" loading="lazy" width="600" height="1067" />
-<figcaption>○ 体に合ったシャツと、裾の止まったパンツ</figcaption>
+<img src="/images/blog/size-ok-white.jpg" alt="腕まわりも胴まわりも体に沿った白いシャツの上半身" loading="lazy" width="600" height="800" />
+<figcaption>○ 腕まわりも胴まわりも、体に沿っている</figcaption>
 </figure>
 </div>
 
-肩の縫い目の位置、胴まわり、袖の長さ。どこを見ればいいかは、この1枚で分かります。
-
-<div class="photo-steps" style="max-width:360px;margin-left:auto;margin-right:auto">
+<div class="photo-compare">
 <figure>
-<img src="/images/blog/size-ok-blue.jpg" alt="肩の縫い目が肩の位置にあり、胴まわりも余っていない水色のシャツの上半身" loading="lazy" width="600" height="800" />
-<figcaption>肩の縫い目は肩の位置に、胴まわりは余らせない</figcaption>
+<img src="/images/blog/size-ng-pink.jpg" alt="ピンクのシャツの上半身。腕まわりの生地が余って、袖がふくらんでいる" loading="lazy" width="600" height="800" />
+<figcaption>× 袖がふくらんでいる</figcaption>
+</figure>
+<figure>
+<img src="/images/blog/size-ok-grey.jpg" alt="肩の縫い目が肩の位置にあり、腕まわりも余っていない水色のシャツの上半身" loading="lazy" width="600" height="800" />
+<figcaption>○ 肩の縫い目が、肩の位置にある</figcaption>
 </figure>
 </div>
 
 <div class="graphic">
-<p class="graphic-label">ビジネスの服装、サイズの基準</p>
+<p class="graphic-label">シャツのサイズの選び方</p>
 <div class="graphic-body">
+<p class="graphic-sub">首まわりと袖の長さだけで選ばない</p>
+スリムフィットか、レギュラーフィットか。体の形に合った型を選ぶ
 <p class="graphic-sub">肩の縫い目は、肩の骨の位置に</p>
-シャツもニットも、肩の縫い目が腕のほうに落ちていたら大きい。肩より内側に食い込んでいたら小さい
-<p class="graphic-sub">シャツの袖は、手首の骨にかかる長さ</p>
-手の甲までかかるのは長すぎる。ジャケットを着たとき、袖口から1〜1.5cmほどシャツが見えるのが目安
-<p class="graphic-sub">胴まわりは、生地が余らず、張りつかない</p>
-シャツはベルトの上で膨らまない。ニットは横にシワが寄らない
-<p class="graphic-sub">パンツの裾は、靴に軽く触れるくらい</p>
-靴の上で何重にもたまるなら、すぐ直しに出す
+縫い目が腕のほうに落ちていたら大きい。肩より内側に食い込んでいたら小さい
+<p class="graphic-sub">腕まわりと胴まわりは、生地が余らず、張りつかない</p>
+腕を下ろしたとき、袖がふくらまない。胴に横シワが寄らない
+<p class="graphic-sub">合わなければ、ブランドを変える</p>
+型の基準は、ブランドやメーカーによって違う。合う1枚が見つからなければ、オーダーで作る
 </div>
 </div>
 
-<strong>きれいにする前に、まずサイズを合わせる。</strong>それだけで、同じ服が、自分のために選んだ服に変わります。
+<strong>きれいにする前に、まずサイズを合わせる。</strong>それだけで、同じシャツが、自分のために選んだ服に変わります。
 
 自分の見た目が今どの段階にあるかは、まず[1分の診断](/service/personal/#diagnosis)で確認できます。
 
