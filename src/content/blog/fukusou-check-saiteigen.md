@@ -6,6 +6,7 @@ draft: false
 image: "/images/blog/fukusou-check-saiteigen.png"
 imageAlt: "出社前に、全身鏡の前でジャケットの背中を確認しているビジネスパーソン"
 ---
+<p class="post-hook">新人に服装を教えるとき、「清潔感のある服装で」の一言で済ませていませんか。最低限は、具体的な言葉にしないと伝わりません。</p>
 
 朝、家を出る前に鏡を見る。顔と髪を確かめて、玄関を出る。
 

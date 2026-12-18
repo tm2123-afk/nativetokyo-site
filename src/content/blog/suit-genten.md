@@ -6,6 +6,7 @@ draft: false
 image: "/images/blog/suit-genten.jpg"
 imageAlt: "ダークネイビーのスーツに白いシャツ、紺の小紋のネクタイ、胸ポケットに白いチーフを合わせた胸元"
 ---
+<p class="post-hook">新入社員に「スーツは自分で選んで」と任せていませんか。最初にそろえる1式で、その社員の何年分もの印象が決まります。</p>
 
 <figure class="quote-figure">
 <img src="/images/blog/black-suit-business.jpg" alt="朝の東京駅丸の内口の横断歩道を、黒いスーツに白いシャツの会社員たちが渡っている様子" loading="lazy" width="1376" height="768" />
@@ -195,6 +196,6 @@ NATIVETOKYOでは、プレゼンス（存在感）を4つの要素「MOVE」で�
 
 ---
 
-NATIVETOKYOでは、スーツや持ち物の選び方から、姿勢、話し方まで、<strong>管理職という役職に見合ったプレゼンス（存在感）</strong>を身につける個別指導と法人研修を行っています。原点の1式を揃えるための、買い物への同行も行っています。
+NATIVETOKYOの[プレゼンス研修](/service/presence/)では、社員の服装や持ち物の基準づくりから、姿勢、声、話し方まで、<strong>組織としてのプレゼンス（存在感）</strong>を整えます。
 
-個人の方は[30分の個別診断（オンライン・初回無料）](/service/personal/)から、法人の方は[プレゼンス研修](/service/presence/)のページからご相談ください。
+貴社の今の段階は、[1分のチェック](/service/presence/#diagnosis)で確認できます。研修のご相談は、[お問い合わせ](/contact/)からどうぞ。
