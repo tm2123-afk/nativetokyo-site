@@ -74,7 +74,7 @@ const articleLd = {
         <h1 class="post-title">{post.data.title}</h1>
         {post.data.dek && <p class="post-dek">{post.data.dek}</p>}
         <div class="post-byline">
-          <img src="/images/author.jpg" alt="マツモトタイシ" width="40" height="40" />
+          <img src="/images/author-seminar.jpg" alt="マツモトタイシ" width="40" height="40" />
           <div>
             <p class="post-byline-name">マツモトタイシ</p>
             <p class="post-byline-meta">
@@ -152,11 +152,12 @@ const articleLd = {
 
         <!-- 著者 -->
         <div class="post-author">
-          <img src="/images/author.jpg" alt="マツモトタイシ" class="w-14 h-14 rounded-full object-cover shrink-0" width="56" height="56" />
+          <img src="/images/author-seminar.jpg" alt="法人研修で話すマツモトタイシ" class="shrink-0" width="96" height="96" />
           <div>
-            <p class="font-bold text-navy text-[15px] mb-1.5">マツモトタイシ</p>
+            <p class="post-author-label">この記事を書いた人</p>
+            <p class="font-bold text-navy text-[15px] mb-1.5">マツモトタイシ<span class="font-normal text-ink/60 text-[13px]">　NATIVETOKYO 代表</span></p>
             <p class="text-[13px] leading-loose text-ink/70">
-              NATIVETOKYO 代表。ロンドン芸術大学（University of the Arts London）でファッションを、Wharton School・University of Michigan で心理学・行動科学を学ぶ。服装から話し方まで、プレゼンス（存在感）を個人指導と法人研修で提供。
+              法人向けのプレゼンス研修（Presence Management）の講師として、企業の研修で、社員の服装、姿勢、声、話し方を指導している。ロンドン芸術大学（University of the Arts London）でファッションを、Wharton School・University of Michigan で心理学・行動科学を学ぶ。見た目の印象を、感覚ではなく、根拠と具体的な基準で説明することを大切にしている。
               <a href="/about/" class="text-navy underline">プロフィール →</a>
             </p>
           </div>
@@ -406,6 +407,7 @@ const articleLd = {
   }
 
   .post-author { margin-top: 72px; padding-top: 28px; border-top: 1px solid #e6e4df; display: flex; gap: 16px; align-items: flex-start; }
-  .post-author img { width: 48px; height: 48px; border-radius: 9999px; object-fit: cover; flex-shrink: 0; }
+  .post-author img { width: 96px; height: 96px; border-radius: 2px; object-fit: cover; flex-shrink: 0; }
+  .post-author-label { font-size: 11px; letter-spacing: .12em; color: #E31C79; margin-bottom: 6px; font-weight: 700; }
   .post-related { background: #fff; padding: 0 0 80px; }
 </style>
