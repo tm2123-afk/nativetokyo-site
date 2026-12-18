@@ -10,7 +10,7 @@ import GiantWord from '../../components/GiantWord.astro';
 import BlogList from '../../components/BlogList.astro';
 import { PAGE_SIZE } from './page/[page].astro';
 
-const posts = (await getCollection('blog', ({ data }) => !data.draft))
+const posts = (await getCollection('blog', ({ data }) => !data.draft && data.audience !== 'personal'))
   .sort((a, b) => Number(b.data.pinned) - Number(a.data.pinned) || b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 
 const lastPage = Math.max(1, Math.ceil(posts.length / PAGE_SIZE));

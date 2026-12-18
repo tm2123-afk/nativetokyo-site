@@ -17,6 +17,8 @@ const blog = defineCollection({
     imageAlt: z.string().optional(),
     // 記事ページのタイトルの下に出す、短い導入文（任意）
     dek: z.string().optional(),
+    // personal にすると、ブログ一覧と関連記事から外し、個人の方へのページにだけ一覧で出す（URLと検索はそのまま）
+    audience: z.enum(['corporate', 'personal']).default('corporate'),
   }),
 });
 

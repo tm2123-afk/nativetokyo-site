@@ -15,7 +15,8 @@ export async function getStaticPaths() {
     props: {
       post,
       // 回遊とクロール導線のため、自分以外の新しい記事を最大3件渡す
-      related: posts.filter((p) => p.id !== post.id).slice(0, 3),
+      // 個人向けの記事どうし、法人向けの記事どうしでつなぐ
+      related: posts.filter((p) => p.id !== post.id && p.data.audience === post.data.audience).slice(0, 3),
     },
   }));
 }
@@ -104,9 +105,11 @@ const articleLd = {
              JavaScriptが動かない環境では、記事の直後にそのまま表示される -->
         <aside class="mid-cta" id="mid-cta">
           <p class="mid-cta-label">1分チェック</p>
-          <p class="mid-cta-text">貴社のプレゼンス（存在感）は、組織として今どの段階にあるか。1分のチェックで分かります。</p>
+          <p class="mid-cta-text">{post.data.audience === 'personal'
+            ? 'あなたのプレゼンス（存在感）が、今どの段階にあるか。1分のチェックで分かります。'
+            : '貴社のプレゼンス（存在感）は、組織として今どの段階にあるか。1分のチェックで分かります。'}</p>
           <a
-            href="/service/presence/#diagnosis"
+            href={post.data.audience === 'personal' ? '/service/personal/#diagnosis' : '/service/presence/#diagnosis'}
             class="mid-cta-button"
             data-ga="cta_diagnosis_click"
             data-ga-location="blog_mid"

@@ -4,6 +4,11 @@ import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import Diagnosis from '../../components/Diagnosis.astro';
 import DiagonalSplit from '../../components/DiagonalSplit.astro';
+import { getCollection } from 'astro:content';
+
+// 個人向けの服装の記事（audience: personal）
+const personalPosts = (await getCollection('blog', ({ data }) => !data.draft && data.audience === 'personal'))
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 
 const faqs = [
   { q: '会社の研修ではなく、個人でも申し込めますか？', a: 'はい。経営者や役員の方から、昇進や転職を控えた方まで、個人でお申し込みいただけます。' },
@@ -236,6 +241,24 @@ const ctaClass = 'label inline-block px-10 py-[18px] bg-magenta text-white round
         </div>
       </div>
     </section>
+
+    <!-- 服装の記事（個人向け） -->
+    {personalPosts.length > 0 && (
+      <section class="px-6 md:px-16 py-20 border-t border-line">
+        <p class="label text-magenta mb-5">COLUMN</p>
+        <h2 class="font-mincho font-bold text-2xl md:text-3xl text-navy mb-10">服装の記事</h2>
+        <ul class="grid md:grid-cols-2 gap-px bg-line border border-line max-w-4xl">
+          {personalPosts.map((p) => (
+            <li class="bg-paper">
+              <a href={`/blog/${p.id}/`} class="block p-6 hover:bg-white transition-colors" data-ga="personal_post_click" data-ga-location="personal_lp">
+                <span class="block font-bold text-[15px] text-navy leading-relaxed mb-2">{p.data.title}</span>
+                <span class="text-xs text-ink/60 leading-relaxed" style="display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden">{p.data.description}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
 
     <!-- 10. FAQ -->
     <section class="px-6 md:px-16 py-20 border-t border-line">

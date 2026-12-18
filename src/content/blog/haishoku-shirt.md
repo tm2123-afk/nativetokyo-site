@@ -2,6 +2,7 @@
 title: "ビジネスシャツのNG3つ。当てはまったら、信用を落としています"
 description: "シャツは、もともと下着です。下着に装飾がいらないように、ビジネスシャツにも装飾はいりません。おしゃれのつもりで選んだシャツが、ビジネスの場でプレゼンス（格）を下げているNGを3つ、写真つきで解説します。売り場で勧められても、選んではいけない理由まで。"
 pubDate: 2026-11-24
+audience: personal
 updatedDate: 2026-12-01
 draft: false
 image: "/images/blog/haishoku-shirt.png"
