@@ -256,6 +256,11 @@ export default {
       return new Response('サーバーエラーが発生しました。', { status: 500 });
     }
 
+    // 移動したページ
+    if (url.pathname === '/case/ai-dx-shien' || url.pathname === '/case/ai-dx-shien/') {
+      return Response.redirect(new URL('/case/', request.url).toString(), 301);
+    }
+
     // API以外は全部、ビルド済みの静的ファイルをそのまま返す
     return env.ASSETS.fetch(request);
   },
