@@ -1,0 +1,43 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import PageHero from '../../components/PageHero.astro';
+
+const cases = [
+  {
+    href: '/case/ai-dx-shien/',
+    img: '/images/profile-seminar.jpg',
+    industry: '上場AI・DX導入支援企業',
+    title: '「一流のパートナー企業」にふさわしい見え方を、役員のプレゼンス（存在感）から整える',
+    menu: '役員向け研修（3か月）／新卒社員向け研修／社内ガイドラインの作成',
+  },
+];
+---
+
+<Layout
+  title="導入事例"
+  description="NATIVETOKYOのプレゼンス研修の導入事例。実施した内容、研修中に起きたこと、研修後の変化をご紹介します。"
+  path="/case"
+  breadcrumbs={[{ name: '導入事例', path: '/case' }]}
+>
+  <Header />
+  <main id="main">
+    <PageHero eyebrow="CASE" title="導入事例" lead="実際に行った研修の内容と、その後の変化をご紹介します。会社名は伏せて掲載しています。" />
+    <section class="px-6 md:px-16 py-16">
+      <div class="grid md:grid-cols-2 gap-10 max-w-5xl">
+        {cases.map((c) => (
+          <a href={c.href} class="group block border border-line hover:border-navy transition-colors">
+            <img src={c.img} alt="" width="1600" height="1067" class="w-full aspect-[3/2] object-cover" loading="lazy" />
+            <div class="p-7">
+              <p class="label text-magenta mb-3">{c.industry}</p>
+              <p class="font-mincho font-bold text-navy text-lg leading-relaxed mb-4 group-hover:underline">{c.title}</p>
+              <p class="text-xs text-ink/60 leading-relaxed">{c.menu}</p>
+            </div>
+          </a>
+        ))}
+      </div>
+    </section>
+  </main>
+  <Footer />
+</Layout>

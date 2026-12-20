@@ -1,0 +1,130 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+
+const title = '上場AI・DX導入支援企業｜役員のプレゼンス（存在感）から、会社の見え方を整える';
+const description = '上場後の急拡大期にあるAI・DX導入支援企業で、役員向けプレゼンス研修（3か月）、新卒社員向け研修、社内ガイドラインの作成を行った導入事例です。';
+
+const overview = [
+  { k: '業種', v: 'AI・DX導入支援（上場企業）' },
+  { k: '組織の状況', v: '上場後の急拡大期。新卒・中途の採用で人数が大きく増え、部門と役員も増えている' },
+  { k: '実施内容', v: '役員向けプレゼンス研修（3か月・継続）／新卒社員向けプレゼンス研修（単発）／社内ガイドラインの作成' },
+];
+
+const voicesExec = [
+  '実営業での立ち振る舞いを振り返り、改善する良いきっかけになった。日々の積み重ねで血肉にしていきたい。',
+  '特にエグゼクティブ層と関わる際は、今回学んだことを意識して今後の営業活動に活かしていければと思う。',
+  '楽しかった。一方で、一朝一夕で人はそう簡単には変わらないのだとも感じた。',
+];
+
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: title,
+  description,
+  image: 'https://nativetokyo.jp/images/profile-seminar.jpg',
+  author: { '@type': 'Organization', name: 'NATIVETOKYO' },
+  publisher: { '@type': 'Organization', name: 'NATIVETOKYO' },
+  datePublished: '2026-12-20',
+};
+---
+
+<Layout
+  title={title}
+  description={description}
+  path="/case/ai-dx-shien"
+  ogImage="/images/profile-seminar.jpg"
+  breadcrumbs={[{ name: '導入事例', path: '/case' }, { name: '上場AI・DX導入支援企業', path: '/case/ai-dx-shien' }]}
+  jsonLd={ld}
+>
+  <Header />
+
+  <main id="main">
+    <section class="px-6 md:px-16 pt-16 md:pt-24 pb-14 border-b border-line grid md:grid-cols-[1fr_minmax(0,300px)] gap-10 md:gap-16 items-end">
+      <div>
+        <p class="label text-magenta mb-5 flex items-center gap-3">
+          <span class="w-8 h-px bg-magenta inline-block"></span>CASE 01
+        </p>
+        <p class="text-sm text-ink/60 mb-4">上場AI・DX導入支援企業</p>
+        <h1 class="font-mincho font-extrabold text-navy leading-[1.5] text-[clamp(26px,3.8vw,42px)] max-w-3xl [word-break:auto-phrase]">
+          「一流のパートナー企業」にふさわしい見え方を、役員のプレゼンス（存在感）から整える
+        </h1>
+      </div>
+      <figure class="max-w-[300px]">
+        <img src="/images/profile-seminar.jpg" alt="法人向けのプレゼンス研修で話すマツモトタイシ" width="799" height="1065" class="w-full aspect-[3/4] object-cover rounded-sm" loading="eager" />
+        <figcaption class="text-xs text-ink/50 mt-3">代表 マツモトタイシ</figcaption>
+      </figure>
+    </section>
+
+    <section class="px-6 md:px-16 py-14">
+      <p class="label text-magenta mb-5">OVERVIEW</p>
+      <h2 class="font-mincho font-bold text-xl text-navy mb-8">プロジェクト概要</h2>
+      <dl class="max-w-3xl border-t border-line">
+        {overview.map((o) => (
+          <div class="grid md:grid-cols-[10rem_1fr] gap-2 md:gap-8 py-5 border-b border-line">
+            <dt class="text-sm font-bold text-navy">{o.k}</dt>
+            <dd class="text-sm leading-loose text-ink/80">{o.v}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+
+    <article class="px-6 md:px-16 pb-10 max-w-3xl case-body">
+      <p class="label text-magenta mb-5">BEFORE</p>
+      <h2>導入前の課題：伸びる技術力・事業規模と、「会社の見え方」の差</h2>
+      <p>上場後、新卒・中途ともに人数を大きく増やす急拡大の時期でした。部門と役員が増えるなかで、経営の課題として挙がったのが、<strong>「名実ともに一流の支援企業」としての見え方</strong>です。</p>
+      <p>とくに課題だったのは、専門領域で成果を上げて昇進した、専門職・コンサルタント出身の役員の、社外での見え方でした。</p>
+      <p>専門性も実績もある一方で、営業や社外との折衝の経験は多くありません。「会社の顔」としてメディアの取材を受ける場面や、大手企業の経営層と商談する場面で、会社の実力や成長に見合った存在感を出しきれていませんでした。</p>
+      <p>また、組織が急に大きくなるなかで、「自社としてどう見られるべきか」という共通の基準がなく、一人ひとりの感覚に任されていました。</p>
+
+      <p class="label text-magenta mb-5 mt-16">APPROACH</p>
+      <h2>実施したこと：「トップの変化」と「基準の言葉にすること」を同時に進める</h2>
+      <p>単発のマナー研修で終わらせず、組織全体の見え方を引き上げるために、次の3つを組み合わせて設計しました。</p>
+      <h3>1. 役員向けプレゼンス研修（3か月）</h3>
+      <p>会社の顔となる役員を対象に、3か月の継続研修を行いました。服装・アピアランスの見直しから、経営層との商談や取材で主導権を握る話し方、「間」の使い方まで、実践しながら身につけました。</p>
+      <h3>2. 新卒社員向けプレゼンス研修（単発）</h3>
+      <p>これから会社の文化を担う新卒社員に、プロとしての第一印象と、立ち居振る舞いの基礎を伝えました。</p>
+      <h3>3. 社内ガイドラインの作成</h3>
+      <p>研修で学んだことを一人ひとりの感覚で終わらせず、組織全体で再現できる共通の基準として、ガイドラインにまとめました。</p>
+
+      <p class="label text-magenta mb-5 mt-16">AFTER</p>
+      <h2>導入後の変化：役員の変化が、組織全体の基準を引き上げる</h2>
+      <p>いちばん大きかったのは、まず役員の意識と振る舞いが変わったことです。</p>
+      <p>専門職出身の役員が、自分の服装や話し方、社外での振る舞いを意図して組み立てるようになりました。その結果、取材や取引先との商談で受け取られる<strong>「会社の印象」そのものが、一段上がりました</strong>。</p>
+      <p>さらに、「上の人が変わった姿」を社員が日常的に目にするようになり、社内に自然と広がっていきました。役員の変化が生んだ空気と、新卒研修・社内ガイドラインという仕組みが噛み合い、会社全体として「一流のパートナー企業にふさわしい見え方」が根づき始めています。</p>
+      <p>組織の見え方を決めるのは、ロゴやWebサイトだけではありません。<strong>経営層自身のプレゼンス（存在感）が、それ以上に大きく効く</strong>。私たちがあらためて実感した取り組みでした。</p>
+    </article>
+
+    <section class="px-6 md:px-16 py-16 bg-navy text-paper">
+      <p class="label text-magenta mb-5">VOICE</p>
+      <h2 class="font-mincho font-bold text-xl mb-10">受講者の声</h2>
+      <p class="text-sm font-bold mb-6 text-paper/90">役員・エグゼクティブ層向け研修より</p>
+      <ul class="space-y-6 max-w-3xl">
+        {voicesExec.map((v) => <li class="text-sm leading-loose text-paper/80 border-l-2 border-magenta pl-5">「{v}」</li>)}
+      </ul>
+    </section>
+
+    <section class="px-6 md:px-16 py-20 border-t border-line">
+      <h2 class="font-mincho font-bold text-2xl md:text-3xl mb-6 max-w-2xl leading-relaxed text-navy">
+        同じような課題をお持ちの企業さまへ
+      </h2>
+      <p class="text-sm text-ink/75 mb-10 max-w-2xl leading-loose">
+        「急拡大に合わせて、会社の段階に見合った見え方を整えたい」「専門職・技術職出身の役員や管理職の、社外での存在感を高めたい」とお考えの経営者・人事ご担当者さまは、お気軽にご相談ください。お見積りは無料です。
+      </p>
+      <div class="flex flex-wrap gap-4">
+        <a href="/contact/" data-ga="cta_contact_click" data-ga-location="case_ai_dx" class="label px-10 py-[18px] bg-magenta text-white rounded-sm hover:bg-[#B3145C] transition-colors inline-block">研修について相談する</a>
+        <a href="/service/presence/" data-ga="cta_service_click" data-ga-location="case_ai_dx" class="label px-10 py-[18px] border border-navy text-navy rounded-sm hover:bg-navy hover:text-paper transition-colors inline-block">プレゼンス研修を見る</a>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>
+
+<style>
+  .case-body h2 { font-family: var(--font-mincho, serif); font-weight: 700; font-size: 1.35rem; line-height: 1.7; color: #1B2A4A; margin-bottom: 1.5rem; }
+  .case-body h3 { font-weight: 700; font-size: 1rem; color: #1B2A4A; margin: 2rem 0 0.75rem; }
+  .case-body p:not(.label) { font-size: 15px; line-height: 2.1; color: rgb(0 0 0 / 0.8); margin-bottom: 1.25rem; }
+  .case-body strong { color: #1B2A4A; }
+</style>
