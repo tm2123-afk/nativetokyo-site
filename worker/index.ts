@@ -257,6 +257,9 @@ export default {
     }
 
     // 移動したページ
+    if (url.pathname === '/service/ai-ningenryoku' || url.pathname === '/service/ai-ningenryoku/') {
+      return Response.redirect(new URL('/service/presence/#ai', request.url).toString(), 301);
+    }
     if (url.pathname === '/case/ai-dx-shien' || url.pathname === '/case/ai-dx-shien/') {
       return Response.redirect(new URL('/case/', request.url).toString(), 301);
     }

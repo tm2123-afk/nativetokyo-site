@@ -75,7 +75,7 @@ imageAlt: "会議室でホワイトボードを前に考えているビジネス
   <text x="340" y="336" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1B2A4A" fill-opacity="0.7">経験を結びつけて生む</text>
 </svg>
 
-NATIVETOKYOでは、真ん中の層を[プレゼンス研修](/service/presence/)で、その上の組織マネジメントの層を[AI時代の人間力研修](/service/ai-ningenryoku/)で扱っています。
+NATIVETOKYOでは、真ん中の層を[プレゼンス研修](/service/presence/)で扱い、その上の組織の層は、社内ガイドラインの作成で支えています。
 
 ## 組織として扱う場合の注意点
 

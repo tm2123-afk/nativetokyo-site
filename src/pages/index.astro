@@ -93,24 +93,25 @@ import Insignia from '../components/Insignia.astro';
     <section class="relative px-6 md:px-16 py-24 border-t border-line overflow-hidden">
       <Insignia class="hidden lg:block -bottom-24 -right-24 w-72 h-72 opacity-70" />
       <p class="label text-magenta mb-5 relative z-10">サービス</p>
-      <h2 class="font-mincho font-bold text-2xl md:text-3xl text-navy mb-12 relative z-10">2つの研修</h2>
-      <div class="relative z-10 grid md:grid-cols-2 gap-px bg-line border border-line" data-reveal-group>
-        <a href="/service/presence/" class="bg-paper p-8 md:p-10 group hover:bg-white/80 transition-colors" data-reveal>
-          <h3 class="font-mincho font-bold text-xl text-navy mb-4">プレゼンス研修</h3>
-          <p class="text-sm leading-loose text-ink/70 mb-6">
-            見た目・声・姿勢・視線から話し方まで、相手にどう受け取られるかを扱います。内容以前で減点されているのか、印象が弱いだけなのか、
-            任せたいと思われているのか。3段階で現状を診断し、段階に応じた改善を組み立てます。
-          </p>
-          <span class="text-sm text-navy border-b border-navy pb-0.5">詳しく見る →</span>
-        </a>
-        <a href="/service/ai-ningenryoku/" class="bg-paper p-8 md:p-10 group hover:bg-white/80 transition-colors" data-reveal>
-          <h3 class="font-mincho font-bold text-xl text-navy mb-4">AI時代の人間力研修</h3>
-          <p class="text-sm leading-loose text-ink/70 mb-6">
-            AIが分析も文章作成もこなす時代に、人に残る仕事は何か。「共感力が大事」で終わらせず、
-            6つの能力に分解して、明日から実行できる行動レベルまで具体化します。
-          </p>
-          <span class="text-sm text-navy border-b border-navy pb-0.5">詳しく見る →</span>
-        </a>
+      <h2 class="font-mincho font-bold text-2xl md:text-3xl text-navy mb-12 relative z-10">プレゼンス研修（Presence Management）</h2>
+      <a href="/service/presence/" class="relative z-10 block bg-paper border border-line p-8 md:p-10 group hover:bg-white/80 transition-colors mb-px" data-reveal>
+        <p class="text-[15px] leading-loose text-ink/75 mb-6 max-w-3xl">
+          見た目・声・姿勢・視線から話し方まで、相手にどう受け取られるかを扱います。内容以前で減点されているのか、印象が弱いだけなのか、任せたいと思われているのか。現状を診断し、段階に応じた改善を組み立てます。
+        </p>
+        <span class="text-sm text-navy border-b border-navy pb-0.5">詳しく見る →</span>
+      </a>
+      <p class="relative z-10 text-sm font-bold text-navy mt-10 mb-5">貴社の課題に合わせて、ここから始められます</p>
+      <div class="relative z-10 grid md:grid-cols-3 gap-px bg-line border border-line" data-reveal-group>
+        {[
+          { h: '#angles', t: '服装の自由化・身だしなみの基準', d: '注意したいのに、ハラスメントが怖くて言えない。' },
+          { h: '#angles', t: '昇格・管理職の存在感', d: '役職は上がったのに、振る舞いが変わらない。' },
+          { h: '#ai', t: 'AI時代に、人に残るもの', d: '資料はAIで揃う。差がつくのは、誰がどう伝えるか。' },
+        ].map((x) => (
+          <a href={`/service/presence/${x.h}`} class="bg-paper p-7 group hover:bg-white/80 transition-colors" data-reveal>
+            <h3 class="font-bold text-navy mb-2 text-[15px]">{x.t}</h3>
+            <p class="text-[13px] leading-loose text-ink/70">{x.d}</p>
+          </a>
+        ))}
       </div>
     </section>
 
@@ -121,7 +122,7 @@ import Insignia from '../components/Insignia.astro';
         まず、現状を数値で確認してください。
       </h2>
       <p class="text-sm text-paper/80 mb-10 max-w-lg leading-loose">
-        あなたや組織の印象がどの段階にあるかが、1分のチェックで分かります。個人でも、会社としても受けられます。
+        貴社の社員の印象がどの段階にあるかが、1分のチェックで分かります。
       </p>
       <a
         href="/service/presence#diagnosis"

@@ -12,6 +12,7 @@ const faqs = [
   { q: '単発のセミナーだけでも依頼できますか？', a: '可能です。単発のセミナーから始めて、効果を確認したうえで、実践やガイドラインの策定に進むこともできます。' },
   { q: '「見た目の指導」という理解で合っていますか？', a: '外見はあくまで一部です。見た目に加えて、姿勢・声・視線・間、そして話し方や言葉の選び方まで、「相手にどう受け取られるか」を左右するもの全体を扱います。服装指導だけを行うプログラムではありません。' },
   { q: 'オンライン研修に対応していますか？', a: '対応可能です。ただし非言語情報を扱う性質上、対面の方が精度が上がる領域があるため、初回は対面を推奨しています。' },
+  { q: '社内のAIリテラシー研修と併せて実施できますか？', a: '可能です。ツールの使い方を扱うAIリテラシー研修と、AIに任せた後に人が担う、対面での伝え方や見え方を扱うプレゼンス研修は、内容が重ならず補い合う関係にあります。' },
   { q: '費用はどのくらいですか？', a: '実施形式・回数・人数によって変動します。単発セミナーから年間パートナーシップまで幅がありますので、お問い合わせ時に課題をお聞かせいただければ、個別にお見積りをご案内します。' },
 ];
 
@@ -73,6 +74,30 @@ const faqLd = {
       </ul>
     </section>
 
+    <!-- 入り口（切り口） -->
+    <section id="angles" class="px-6 md:px-16 py-20 border-t border-line scroll-mt-20">
+      <p class="label text-magenta mb-5">ENTRY POINTS</p>
+      <h2 class="font-mincho font-bold text-2xl text-navy mb-4">3つの入り口から始められます</h2>
+      <p class="text-[15px] leading-loose text-ink/75 mb-12 max-w-3xl">研修の中身は同じです。貴社がいま抱えている課題から入り、同じ考え方で整えていきます。</p>
+      <div class="grid md:grid-cols-3 gap-px bg-line border border-line">
+        <div class="bg-paper p-7">
+          <p class="label text-magenta mb-3">01</p>
+          <h3 class="font-bold text-navy mb-3 text-[15px]">服装の自由化・身だしなみの基準</h3>
+          <p class="text-[13px] leading-loose text-ink/70">服装を自由にしたら、社外での見え方がばらばらになった。注意したいが、ハラスメントを疑われそうで言えない。会社としての基準をつくり、根拠を持って伝えられる状態にします。</p>
+        </div>
+        <div class="bg-paper p-7">
+          <p class="label text-magenta mb-3">02</p>
+          <h3 class="font-bold text-navy mb-3 text-[15px]">昇格・管理職の存在感</h3>
+          <p class="text-[13px] leading-loose text-ink/70">昇格した人に、役職にふさわしい変化が見えない。専門職から上がった役員が、取材や商談で会社の実力に見合った存在感を出しきれていない。服装、話し方、振る舞いを、役割に合わせて組み立て直します。<a href="/case/" class="text-navy border-b border-navy">導入事例</a></p>
+        </div>
+        <div id="ai" class="bg-paper p-7 scroll-mt-24">
+          <p class="label text-magenta mb-3">03</p>
+          <h3 class="font-bold text-navy mb-3 text-[15px]">AI時代に、人に残るもの</h3>
+          <p class="text-[13px] leading-loose text-ink/70">資料も分析も、AIを使えば誰でも一定の質になります。中身で差がつきにくくなるほど、商談や会議で残る差は、誰がどう伝えるか。対面で「この人の話を聞こう」と思わせる見え方と話し方を扱います。</p>
+        </div>
+      </div>
+    </section>
+
     <!-- 3段階（診断の考え方） -->
     <section class="px-6 md:px-16 py-20 border-t border-line">
       <p class="label text-magenta mb-5">診断の考え方</p>
@@ -121,7 +146,7 @@ const faqLd = {
           class="text-navy border-b border-navy pb-0.5"
           data-ga="service_to_article"
           data-ga-location="presence_faq"
-        >プレゼンス研修のメリットは、役職者が勝手に育つ会社になること</a>
+        >プレゼンス研修のメリットとは？役職者が育ち、売上につながる理由</a>
         で解説しています。
       </p>
     </section>
